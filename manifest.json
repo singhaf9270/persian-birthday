@@ -4,7 +4,8 @@
 	"version": "1.0.0",
 	"minAppVersion": "1.0.0",
 	"description": "Displays and reminds upcoming Jalali birthdays at the bottom of the Persian Calendar panel.",
-	"author": "saeedghobadi",
-	"authorUrl": "https://github.com/saeedghobadi",
-	"isDesktopOnly": false
+	"author": "Saeed Ghabadi",
+	"authorUrl": "https://github.com/singhaf9270",
+	"isDesktopOnly": false,
+	"fundingUrl": "https://ble.ir/obsidiandonate"
 }
