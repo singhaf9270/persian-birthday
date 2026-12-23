@@ -148,7 +148,10 @@ module.exports = class PersianBirthdaysPlugin extends Plugin {
   onunload() {
     if (this.renderTimer) window.clearTimeout(this.renderTimer);
     if (this.popupTimer) window.clearTimeout(this.popupTimer);
-    document.querySelectorAll(".pb-widget").forEach((el) => el.remove());
+    document.querySelectorAll(".pb-widget").forEach((el) => {
+      el.remove();
+      el.parentElement?.classList.remove("pb-has-birthday-widget");
+    });
   }
 
   async loadSettings() {
@@ -421,6 +424,7 @@ module.exports = class PersianBirthdaysPlugin extends Plugin {
     const removeAll = () => {
       for (const el of containers) {
         el.querySelectorAll(":scope > .pb-widget").forEach((w) => w.remove());
+        el.classList.remove("pb-has-birthday-widget");
       }
     };
 
@@ -448,6 +452,7 @@ module.exports = class PersianBirthdaysPlugin extends Plugin {
         widget.className = "pb-widget";
         containerEl.appendChild(widget);
       }
+      containerEl.classList.add("pb-has-birthday-widget");
       this.fillWidget(widget, upcoming, pcApi);
     }
   }
