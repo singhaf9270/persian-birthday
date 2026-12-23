@@ -1,0 +1,10 @@
+{
+	"id": "persian-birthdays",
+	"name": "Persian Birthdays",
+	"version": "1.0.0",
+	"minAppVersion": "1.0.0",
+	"description": "Displays and reminds upcoming Jalali birthdays at the bottom of the Persian Calendar panel.",
+	"author": "saeedghobadi",
+	"authorUrl": "https://github.com/saeedghobadi",
+	"isDesktopOnly": false
+}
